@@ -1,0 +1,11 @@
+﻿Reports/
+*.zip
+*.log
+.env
+.env.*
+secrets/
+credentials/
+token*
+*_token*
+*.key
+*.pem
