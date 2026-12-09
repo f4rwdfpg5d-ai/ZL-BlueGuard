@@ -1,11 +1,32 @@
-﻿Reports/
-*.zip
+# Generated machine-specific evidence — never commit
+Reports/
+**/Reports/
+*.pre-animated.bak
+
+# Local logs and archives
 *.log
+*.zip
+*.7z
+*.rar
+*.bak
+*.tmp
+
+# Secrets and credentials
 .env
 .env.*
+!.env.example
 secrets/
 credentials/
-token*
-*_token*
+*token*
+*secret*
+*credential*
 *.key
 *.pem
+*.pfx
+*.p12
+
+# OS/editor files
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

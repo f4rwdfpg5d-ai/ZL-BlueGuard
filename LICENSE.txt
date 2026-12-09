@@ -1,0 +1,16 @@
+ZL BlueGuard — All Rights Reserved
+
+Copyright (c) 2026 the ZL BlueGuard project author.
+
+The source code in this repository is publicly viewable for inspection and
+educational review. Unless the copyright holder grants separate written
+permission, no license is granted to copy, modify, redistribute, sublicense,
+or use this software for commercial purposes.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. The author is not liable for any claim, damages, or other liability
+arising from use of the software.
+
+If you want to publish this project under an open-source license (for example,
+MIT), replace this notice only after deciding which permissions you intend
+to grant.
